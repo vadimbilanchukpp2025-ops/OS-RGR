@@ -1,0 +1,43 @@
+<!-- wp:heading -->
+<h2>Привіт! Я Вадим Біланчук</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Студент групи ПП-24 Національного університету «Львівська політехніка», спеціальність «Комп'ютерні науки». Цікавлюся машинним навчанням, комп'ютерним зором та кількісними фінансами.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>Про цей сайт</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Сторінку створено в межах розрахунково-графічної роботи з дисципліни «Операційні системи». Сайт працює у трьох Docker-контейнерах, які запускаються однією командою <code>docker compose up -d</code>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul>
+<li><strong>db-bilanchuk</strong> — MySQL 8.0, дані зберігаються в томі <code>dbdata</code>;</li>
+<li><strong>wordpress-bilanchuk</strong> — WordPress 5.1.1 на PHP-FPM;</li>
+<li><strong>webserver-bilanchuk</strong> — Nginx 1.15.12, перенаправлення HTTP → HTTPS, TLS-сертифікат створено за допомогою OpenSSL.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3>Дві машини, одна конфігурація</h3>
+<!-- /wp:heading -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><tbody>
+<tr><td><strong>Машина</strong></td><td><strong>ОС</strong></td><td><strong>Docker</strong></td><td><strong>Адреса</strong></td></tr>
+<tr><td>Windows</td><td>Windows 10</td><td>Docker Desktop (WSL 2)</td><td>https://vadym-bilanchuk.local</td></tr>
+<tr><td>Ubuntu VM</td><td>Ubuntu Server 24.04 LTS</td><td>Docker Engine + Compose v2</td><td>https://vadym-bilanchuk-ubuntu.local</td></tr>
+</tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>Машини з'єднані мережею VirtualBox host-only 192.168.56.0/24, тому сайт на віртуальній машині Ubuntu відкривається з браузера Windows.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Код проєкту (docker-compose.yml, конфігурація Nginx) розміщено в репозиторії GitHub, посилання наведено у звіті.</p>
+<!-- /wp:paragraph -->

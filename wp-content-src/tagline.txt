@@ -1,0 +1,1 @@
+WordPress у Docker Compose: MySQL + PHP-FPM + Nginx (SSL)
